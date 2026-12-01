@@ -91,8 +91,8 @@ importers:
         specifier: 3.38.0
         version: 3.38.0(@chakra-ui/react@3.38.0(@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@currents/playwright':
-        specifier: 1.22.2
-        version: 1.22.2
+        specifier: 1.24.0
+        version: 1.24.0
       '@eslint-react/eslint-plugin':
         specifier: 2.13.0
         version: 2.13.0(eslint@9.39.5(jiti@2.7.0))(typescript@5.9.3)
@@ -398,8 +398,8 @@ packages:
     resolution: {integrity: sha512-gkn8E3UC+F4/fCla7QAGMGgGPzxZUL9bU9+4I+KZf9PtCU3DdQCdy7a+er2eg4ewfUzZ2Ic1HcfnHuPkuLPKIw==}
     engines: {node: '>=6'}
 
-  '@currents/playwright@1.22.2':
-    resolution: {integrity: sha512-h1oUyb0RzjlOxJDCWouUK0a+mXRA77Kp6wjl46I/WASvsHiq+unY/u9HIh7g/bbnvMsJNh1yufIRuEd7zdKFCw==}
+  '@currents/playwright@1.24.0':
+    resolution: {integrity: sha512-1w7AC/ly9NXBmnc/dMzuCdRPOgHHFZkinnZl3xx3dm+9WpU7wpC5+rQvPiO6N11RBmOUQgp6+ZNqCizl3hBj7Q==}
     hasBin: true
 
   '@dabh/diagnostics@2.0.9':
@@ -2841,6 +2841,7 @@ packages:
 
   axios-retry@4.5.0:
     resolution: {integrity: sha512-aR99oXhpEDGo0UuAlYcn2iGRds30k366Zfa05XWScR9QaQD4JYiP3/1Qt1u7YlefUOK+cn0CcwoL1oefavQUlQ==}
+    deprecated: axios-retry is no longer maintained. See https://github.com/softonic/axios-retry for alternatives.
     peerDependencies:
       axios: 0.x || 1.x
 
@@ -6741,7 +6742,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@currents/playwright@1.22.2':
+  '@currents/playwright@1.24.0':
     dependencies:
       '@babel/code-frame': 7.29.7
       '@commander-js/extra-typings': 13.1.0(commander@13.1.0)
