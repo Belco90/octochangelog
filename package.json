@@ -67,7 +67,7 @@
 	},
 	"devDependencies": {
 		"@chakra-ui/cli": "3.38.0",
-		"@currents/playwright": "1.22.2",
+		"@currents/playwright": "1.24.0",
 		"@eslint-react/eslint-plugin": "2.13.0",
 		"@eslint/compat": "2.0.5",
 		"@eslint/js": "9.39.5",
