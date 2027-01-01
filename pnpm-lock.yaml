@@ -103,8 +103,8 @@ importers:
         specifier: 9.39.5
         version: 9.39.5
       '@netlify/vite-plugin-tanstack-start':
-        specifier: 1.3.19
-        version: 1.3.19(@tanstack/react-start@1.168.60(esbuild@0.28.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.1.5)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@22.19.17)(babel-plugin-macros@3.1.0)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: 1.4.0
+        version: 1.4.0(@tanstack/react-start@1.168.60(esbuild@0.28.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.1.5)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@22.19.17)(babel-plugin-macros@3.1.0)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
       '@octokit/openapi-types':
         specifier: 27.0.0
         version: 27.0.0
@@ -1118,8 +1118,8 @@ packages:
     resolution: {integrity: sha512-LwPy3VpwMTETniJEgLr67yP8Rt8eORZaQ/NwVXhOOkv9q1F2SANSoJbfkhEmyLpwQ/aoPTAi0bULBDlFHXwEQA==}
     engines: {node: '>=22.12.0'}
 
-  '@netlify/vite-plugin-tanstack-start@1.3.19':
-    resolution: {integrity: sha512-qLrbU7ZWyHtoCdtmTUOUc9VQwMRHfJ5EqAVOwZyXHbp4okdFGeJkpcpwNGa1pHDOvdrVf8dyIK0Plc0KvX829g==}
+  '@netlify/vite-plugin-tanstack-start@1.4.0':
+    resolution: {integrity: sha512-UwS1XWeHqBic4ZutIOUvNOKgOha3XV4w7xov4kVqPN6YtuvtysYO8URcqsPpoOWjxbc4ZLpZH8OzKdUPUHUY2w==}
     engines: {node: ^22.12.0 || >=24.0.0}
     peerDependencies:
       '@tanstack/react-start': '>=1.132.0'
@@ -1131,8 +1131,8 @@ packages:
       '@tanstack/solid-start':
         optional: true
 
-  '@netlify/vite-plugin@3.0.1':
-    resolution: {integrity: sha512-63vL+KpnbfJv+xQSfOn37j8aSOWjiljeaFL9g/HY+YNJpDJ3Y5BPPW1VExx4dcPqXBkggBHm5Y6HpTvBeTSx3Q==}
+  '@netlify/vite-plugin@3.2.0':
+    resolution: {integrity: sha512-A9BoNyflfL86EfKakSNqyJ/jBjRqK1dA5cr4vQwfpMi8ovinSQtsl+TcpmuaC5X8GsdvWputE7eGVwxppncEEw==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       vite: ^5 || ^6 || ^7 || ^8
@@ -7233,9 +7233,9 @@ snapshots:
 
   '@netlify/types@3.3.1': {}
 
-  '@netlify/vite-plugin-tanstack-start@1.3.19(@tanstack/react-start@1.168.60(esbuild@0.28.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.1.5)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@22.19.17)(babel-plugin-macros@3.1.0)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))':
+  '@netlify/vite-plugin-tanstack-start@1.4.0(@tanstack/react-start@1.168.60(esbuild@0.28.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.1.5)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)))(@types/node@22.19.17)(babel-plugin-macros@3.1.0)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
-      '@netlify/vite-plugin': 3.0.1(@types/node@22.19.17)(babel-plugin-macros@3.1.0)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
+      '@netlify/vite-plugin': 3.2.0(@types/node@22.19.17)(babel-plugin-macros@3.1.0)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
       vite: 8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1)
     optionalDependencies:
       '@tanstack/react-start': 1.168.60(esbuild@0.28.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(rolldown@1.1.5)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
@@ -7250,7 +7250,7 @@ snapshots:
       - supports-color
       - unstorage
 
-  '@netlify/vite-plugin@3.0.1(@types/node@22.19.17)(babel-plugin-macros@3.1.0)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))':
+  '@netlify/vite-plugin@3.2.0(@types/node@22.19.17)(babel-plugin-macros@3.1.0)(vite@8.1.6(@types/node@22.19.17)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@netlify/dev': 5.1.15(@types/node@22.19.17)
       '@netlify/dev-utils': 6.0.5
